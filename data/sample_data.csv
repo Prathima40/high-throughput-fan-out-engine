@@ -1,0 +1,21 @@
+id,name,email,age,department
+001,John Doe,john.doe@example.com,28,Engineering
+002,Jane Smith,jane.smith@example.com,34,Marketing
+003,Bob Johnson,bob.johnson@example.com,45,Finance
+004,Alice Williams,alice.williams@example.com,31,Engineering
+005,Charlie Brown,charlie.brown@example.com,29,Sales
+006,Diana Garcia,diana.garcia@example.com,38,HR
+007,Eve Martinez,eve.martinez@example.com,26,Engineering
+008,Frank Davis,frank.davis@example.com,41,Operations
+009,Grace Lee,grace.lee@example.com,33,Marketing
+010,Henry Taylor,henry.taylor@example.com,36,Finance
+011,Ivy Anderson,ivy.anderson@anderson.com,27,Engineering
+012,Jack Wilson,jack.wilson@example.com,30,Sales
+013,Karen White,karen.white@example.com,39,HR
+014,Leo Harris,leo.harris@example.com,32,Engineering
+015,Mia Thomas,mia.thomas@example.com,28,Marketing
+016,Nathan Jackson,nathan.jackson@example.com,35,Finance
+017,Olivia Martin,olivia.martin@example.com,29,Engineering
+018,Paul Thompson,paul.thompson@example.com,44,Operations
+019,Quinn Clark,quinn.clark@example.com,31,Sales
+020,Rachel Rodriguez,rachel.rodriguez@example.com,37,HR

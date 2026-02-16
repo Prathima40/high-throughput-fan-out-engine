@@ -1,0 +1,61 @@
+source:
+  type: CSV
+  path: data/sample_data.csv
+  batch-size: 1000
+  encoding: UTF-8
+
+sinks:
+  - name: rest_api_sink
+    type: REST_API
+    endpoint: http://localhost:8080/api/v1/records
+    rate-limit: 50
+    max-retries: 3
+    timeout-ms: 5000
+    buffer-size: 10000
+    properties:
+      protocol: HTTP/2
+
+  - name: grpc_sink
+    type: GRPC
+    endpoint: localhost:50051
+    rate-limit: 100
+    max-retries: 3
+    timeout-ms: 3000
+    buffer-size: 15000
+    properties:
+      service: com.fanout.service.DataService
+
+  - name: message_queue_sink
+    type: MESSAGE_QUEUE
+    endpoint: kafka-broker:9092
+    rate-limit: 200
+    max-retries: 5
+    timeout-ms: 2000
+    buffer-size: 20000
+    properties:
+      topic: data-fanout
+      partition: 0
+
+  - name: cassandra_sink
+    type: WIDE_COLUMN_DB
+    endpoint: cassandra-host:9042
+    rate-limit: 1000
+    max-retries: 3
+    timeout-ms: 10000
+    buffer-size: 50000
+    properties:
+      table: records
+      keyspace: fanout_db
+      consistency: QUORUM
+
+engine:
+  thread-pool-size: 16
+  use-virtual-threads: true
+  queue-size: 50000
+  enable-dlq: true
+  dlq-path: data/dlq/failed_records.jsonl
+
+monitoring:
+  status-interval-seconds: 5
+  enable-metrics: true
+  log-level: INFO

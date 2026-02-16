@@ -1,0 +1,36 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Compiled class files
+**/target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lombok generated
+lombok.config
+
+# Other
+*.tmp
+*.swp
+
+# Runtime
+*.pid
+
+# IntelliJ
+out/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
